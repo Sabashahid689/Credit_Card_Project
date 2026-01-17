@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Credit Card Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card-container">
+  <div class="credit-card" id="card">
+    <div class="front">
+      <div class="bank">BANK</div>
+      <div class="number" id="card-number">#### #### #### ####</div>
+      <div class="details">
+        <span id="card-name">Your Name</span>
+        <span id="card-expiry">MM/YY</span>
+      </div>
+    </div>
+    <div class="back">
+      <div class="strip"></div>
+      <div class="cvv">CVV: <span id="card-cvv">###</span></div>
+    </div>
+  </div>
+</div>
+
+<form class="form">
+  <input type="text" placeholder="Card Number" id="input-number" maxlength="19">
+  <input type="text" placeholder="Card Holder Name" id="input-name">
+  <input type="text" placeholder="MM/YY" id="input-expiry" maxlength="5">
+  <input type="text" placeholder="CVV" id="input-cvv" maxlength="3">
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>
